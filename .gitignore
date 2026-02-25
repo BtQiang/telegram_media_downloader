@@ -9,6 +9,7 @@
 .mypy_cache/
 .coverage
 settings.json
+coverage.xml
 
 # Distribution / packaging
 .Python
@@ -59,3 +60,9 @@ photo/
 voice/
 video/
 video_note/
+
+# Config file
+config.yaml
+
+# Database
+downloads.sqlite3
